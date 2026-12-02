@@ -32,10 +32,10 @@ Raw data has 62,317 rows and 22 columns, years 1971-2024. It has 78 exact repeat
 
 ## Completed deliverables
 
-- `Spotify_EDA.ipynb` - one consolidated, root-level integration notebook; data inspection, cleaning, correlation evidence, leader actuals, year-over-year growth, chart outputs, and explanations have been run. Member 1–3 analysis sections remain marked pending.
+- `Spotify_EDA.ipynb` - one consolidated, root-level integration notebook; data inspection, cleaning, Member 2's bivariate analysis, leader actuals, year-over-year growth, chart outputs, and explanations have been run. Member 1 and Member 3 sections remain marked pending.
 - Cleaned dataset copy, dataset profile, temporal report, recommendation report and evidence CSV.
 - Root-level notebook and data files now follow the flat, notebook-centered layout of the supplied reference repository.
-- Code explanation with viva questions, reference audit, six temporal graphs, team tracker, handoff template, integration checklist, requirements, and editable 18-slide PPTX draft.
+- Code explanation with viva questions, reference audit, temporal chart set, team tracker, handoff template, integration checklist, requirements, and editable 23-slide PPTX draft.
 
 ## Final submission note
 
@@ -45,7 +45,7 @@ The problem statement requires one consolidated Jupyter notebook, one subjective
 
 Member 1: complete cleaning review and univariate analysis, then submit code/Markdown, graph images, numerical findings, recommendations, and limitations for integration into the single root-level `Spotify_EDA.ipynb`.
 
-Member 2: complete bivariate analysis with sample sizes and correlation caveats; submit code/Markdown, graphs, findings, and limitations for integration into the single root-level `Spotify_EDA.ipynb`.
+Member 2: bivariate analysis is integrated into Section 8 of the root notebook (40 cells, 20 charts); verify the handoff and rehearse the five bivariate slides.
 
 Member 3: complete multivariate and outlier analysis, state the outlier rule, and distinguish errors from valid unusual tracks; submit all evidence for integration into the single root-level `Spotify_EDA.ipynb`.
 
@@ -59,8 +59,8 @@ Member 3: complete multivariate and outlier analysis, state the outlier rule, an
 5. Combine graphs only after confirming consistent columns, cleaning, labels, units, colors, and sample definitions. Keep separate plots if a combined scale would mislead.
 6. Finalize recommendations by linking each action to a verified finding, a measurable success metric, a test plan, and a limitation.
 7. Replace PPT placeholders, verify each number against the team's final notebooks, and keep the conclusion consistent with evidence.
-8. Rehearse the 18-slide story, divide speaking roles, prepare short answers about methods and limitations, and keep a backup copy.
+8. Rehearse the current 23-slide story, divide speaking roles, prepare short answers about methods and limitations, and keep a backup copy.
 
 ## Technical note
 
-A project-local virtual environment was created and the packages in requirements.txt installed. All 26 notebook code cells were executed sequentially with the project-local Python environment; no cell errors occurred, and all 15 graph images were saved and embedded as notebook outputs. A full nbconvert run was not performed for this update. Open the notebook interactively with the setup commands in README.md and review the saved chart outputs.
+A project-local virtual environment was created and the packages in requirements.txt installed. The latest root notebook contains 90 cells (37 code cells) and 34 embedded chart outputs, including Member 2's bivariate section. The leader temporal notebook cells were executed with the project-local Python environment without errors. Open the notebook interactively with the setup commands in README.md and review the saved chart outputs.
