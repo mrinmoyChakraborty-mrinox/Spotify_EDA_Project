@@ -14,6 +14,10 @@ The flat root-level files follow the layout of the supplied reference repository
 
 The final submission follows the reference repository's flat, root-level layout. Exactly one notebook remains in this project: `Spotify_EDA.ipynb`. The two older notebook drafts are preserved outside the repository in `D:\MANHATTAN\Spotify_EDA_Working_Archive\notebooks`. The nested `data/`, `outputs/`, `src/`, `team/`, and `presentation/` folders are supporting work materials; the required analyses and presentation narrative belong in the consolidated root notebook. Member work can be drafted elsewhere for review, but its final code and verified interpretation must be integrated into `Spotify_EDA.ipynb`.
 
+## Member 2 final-presentation notebook
+
+Open [person2_eda.ipynb](person2_eda.ipynb) from the repository root and run all cells after installing the dependencies in `requirements.txt`. It reads the shared cleaned dataset at `data/processed/cleaned_spotify_tracks.csv` and regenerates the bivariate figures and tables. Pearson and Spearman heatmaps use a common blue–white–red scale from −1 to +1. The outlined Pearson cells match the three examples discussed in the presentation.
+
 ## Run the notebook on Windows
 
 From PowerShell:
