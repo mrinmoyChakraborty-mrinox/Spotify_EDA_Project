@@ -1,3 +1,6 @@
 .venv
 .jupyter_data
 src
+tmp
+.codex-build
+src/__pycache__
