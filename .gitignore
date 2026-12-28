@@ -1,6 +1,7 @@
 .venv
 .jupyter_data
-src
 tmp
 .codex-build
-src/__pycache__
+src/*
+!src/spotify_chart_style.py
+src/__pycache__/
