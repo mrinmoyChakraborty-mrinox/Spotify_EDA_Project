@@ -15,6 +15,7 @@ muted_grey = "#B3B3B3"
 muted_blue = "#9DB8D2"
 muted_sand = "#D3B078"
 text_white = "#FFFFFF"
+white = text_white
 grid_grey = "#333333"
 
 spotify_series = [spotify_green, muted_blue, muted_sand, muted_grey, soft_green]
